@@ -1,3 +1,13 @@
+ev3dev-archive-keyring (2) UNRELEASED; urgency=medium
+
+  * Update signature of the archive key to SHA-256, which is required by apt
+    in Debian trixie.
+  * Do not install the key in /etc/apt/trusted.gpg.d/ anymore. Use
+    Signed-By: /usr/share/keyrings/ev3dev-archive-keyring.gpg instead.
+  * Target Debian trixie: debhelper compat 13, Standards-Version 4.7.2.
+
+ -- David Lechner <david@lechnology.com>  Fri, 25 Dec 2026 12:04:22 -0600
+
 ev3dev-archive-keyring (0) stable; urgency=low
 
   * Initial release.
